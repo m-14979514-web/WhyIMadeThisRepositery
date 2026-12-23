@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    background-color: #6ab5db;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes subtleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-subtle-float {
+  animation: subtleFloat 3.4s ease-in-out infinite;
+}
+
+@keyframes shiverText {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  20% { transform: translate(-1.5px, 1px) rotate(-0.6deg); }
+  40% { transform: translate(1.5px, -1px) rotate(0.6deg); }
+  60% { transform: translate(-1px, -1px) rotate(-0.4deg); }
+  80% { transform: translate(1px, 1.5px) rotate(0.5deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+
+.animate-shiver {
+  animation: shiverText 0.14s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-subtle-float,
+  .animate-shiver {
+    animation: none;
+  }
+}

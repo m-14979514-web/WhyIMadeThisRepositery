@@ -1,0 +1,6 @@
+{
+  "name": "Suncrest Coins",
+  "description": "A 3D physics-driven platformer where you hunt 200 hidden coins across a living island, soar into the clouds, and confront a cowardly talking coin inside a floating castle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
